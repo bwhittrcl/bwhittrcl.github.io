@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻_老攻工作室品牌故事_老攻生活美学社区</title>
+<meta name="description" content="老攻是一个专注生活美学与城市慢生活的品牌，提供老攻设计单品、老攻内容栏目与老攻社区活动，记录认真生活的日常细节。">
+<meta name="keywords" content="老攻,老攻工作室,老攻生活美学,老攻社区,老攻单品">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.laogong.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老攻",
+  "alternateName": "老攻生活美学",
+  "url": "https://www.laogong.example/",
+  "logo": "https://www.laogong.example/logo.png",
+  "description": "老攻是专注生活美学与城市慢生活的品牌，涵盖设计单品、内容栏目与社区活动。",
+  "foundingDate": "2018-05-20",
+  "sameAs": [
+    "https://weibo.com/laogong",
+    "https://www.xiaohongshu.com/laogong"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@laogong.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --brand-3:#c9762f;
+  --ink:#1c2430;
+  --muted:#5b6878;
+  --line:#dde3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:#c9762f;color:#fff}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--brand-3));z-index:60;transition:width .12s linear}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.3rem;letter-spacing:.12em;color:var(--brand);
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(47,111,143,.14);
+}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  padding:.35rem .55rem;border-radius:8px;color:var(--muted);
+  font-size:.95rem;transition:color .2s,background .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);background:#eaf1f6}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .3rem .28rem .8rem;background:#fff;
+}
+.search-box input{
+  border:none;outline:none;width:9rem;font-size:.9rem;color:var(--ink);
+  background:transparent;
+}
+.search-box input::placeholder{color:#98a4b4}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;transition:background .2s,transform .2s;
+}
+.search-box button:hover{background:var(--brand-2);transform:translateY(-1px)}
+.burger{
+  display:none;width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+}
+.burger span,.burger span::before,.burger span::after{
+  content:"";display:block;width:20px;height:2px;background:var(--brand);
+  border-radius:2px;position:relative;transition:.25s;
+}
+.burger span::before{position:absolute;top:-6px}
+.burger span::after{position:absolute;top:6px}
+
+main{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+
+/* Hero */
+.hero{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.4rem 0 3rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand-3);font-weight:700;margin-bottom:.9rem;
+  border-left:3px solid var(--brand-3);padding-left:.6rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;
+  color:var(--brand);letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand-3)}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.6rem;max-width:34rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,58,95,.22)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand);background:#fff}
+.btn-ghost:hover{background:#eaf1f6;transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;
+  background:linear-gradient(transparent,rgba(20,32,48,.82));
+  color:#f2f6fa;font-size:.88rem;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.stats strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800}
+.stats span{font-size:.82rem;color:var(--muted)}
+
+/* 通用 section */
+section.block{padding:3.2rem 0;scroll-margin-top:90px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0;color:var(--brand);
+  position:relative;padding-left:.9rem;
+}
+h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;
+  border-radius:3px;background:linear-gradient(var(--brand-2),var(--brand-3));
+}
+h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--ink)}
+.sec-desc{color:var(--muted);max-width:44rem;font-size:.95rem;margin:0}
+
+/* 关于品牌 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-text p{color:#3d4a5c;margin:0 0 1rem}
+.about-text blockquote{
+  margin:1.4rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--brand-3);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--brand);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:1/1;object-fit:cover}
+
+/* 栏目/产品卡片 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d6e4}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,58,95,.88);
+  color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.meta{font-size:.8rem;color:#8194a8}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;
+  color:var(--brand-2);border:1px solid #cfe0ea;border-radius:999px;
+  padding:.22rem .7rem;background:#f4fafd;transition:.2s;
+}
+.like-btn:hover{background:#e2f1f8}
+.like-btn.liked{background:var(--brand-3);color:#fff;border-color:var(--brand-3)}
+.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;
+  color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .7rem;background:#fff;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.fav-btn.saved{background:#fff3e6;color:var(--brand-3);border-color:var(--brand-3)}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.42rem;
+  width:14px;height:14px;border-radius:50%;background:#fff;
+  border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(47,111,143,.10);
+}
+.timeline time{font-size:.82rem;color:var(--brand-3);font-weight:700;letter-spacing:.08em}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* 社区活动 */
+.activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.activity{
+  display:grid;grid-template-columns:130px 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s;
+}
+.activity:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:#c6d6e4}
+.activity img{height:100%;min-height:130px;object-fit:cover}
+.activity-body{padding:1rem 1.1rem 1.1rem}
+.activity-body p{margin:.3rem 0 .6rem;font-size:.9rem;color:var(--muted)}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.75rem;padding:.14rem .55rem;border-radius:6px;background:#eaf1f6;color:var(--brand)}
+
+/* 数据/点评 */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  transition:.25s;display:flex;flex-direction:column;
+}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.voice .quote{font-size:2rem;color:#cfe0ea;line-height:.8;font-family:Georgia,serif}
+.voice p{font-size:.92rem;color:#3d4a5c;margin:.6rem 0 1rem}
+.voice .who{display:flex;align-items:center;gap:.6rem;margin-top:auto}
+.avatar{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.who b{font-size:.9rem;display:block}
+.who small{font-size:.78rem;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;
+  font-weight:600;color:var(--brand);transition:background .2s;
+}
+.faq-q:hover{background:#f4f9fc}
+.faq-q .plus{
+  width:22px;height:22px;flex:0 0 22px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-size:.9rem;line-height:1;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand-3)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a-inner{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* 订阅/联系 */
+.contact{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  border-radius:24px;color:#eef5fa;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.contact h2{color:#fff}
+.contact h2::before{background:linear-gradient(var(--brand-3),#f0b072)}
+.contact p{color:#cfe0ea;margin:.6rem 0 0;font-size:.95rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.subscribe input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;outline:none;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#bcd2e2}
+.subscribe input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.subscribe button{
+  padding:.75rem 1.5rem;border-radius:999px;background:var(--brand-3);
+  color:#fff;font-weight:700;transition:.2s;
+}
+.subscribe button:hover{background:#df8a3c;transform:translateY(-2px)}
+.contact-info{background:rgba(255,255,255,.1);border-radius:18px;padding:1.4rem;font-size:.92rem}
+.contact-info div{padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.contact-info div:last-child{border-bottom:none}
+
+/* 页脚 */
+footer.site{
+  background:#16222f;color:#9fb2c4;margin-top:3rem;padding:2.6rem 1.2rem 1.4rem;
+}
+.foot-inner{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;
+}
+.foot-inner h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.08em}
+.foot-inner ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+.foot-inner a:hover{color:var(--brand-3)}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{font-size:.86rem;line-height:1.8;margin:0;color:#8ea2b5}
+.copy{
+  max-width:1200px;margin:2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 浮动按钮 + toast */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:55}
+.float-tools button{
+  width:46px;height:46px;border-radius:14px;background:#fff;color:var(--brand);
+  box-shadow:0 8px 20px rgba(31,58,95,.22);display:grid;place-items:center;
+  font-size:1rem;border:1px solid var(--line);transition:.22s;
+}
+.float-tools button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(22,34,47,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:1.8rem;padding-top:2.4rem}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-wrap{padding:.6rem .9rem}
+  .burger{display:flex}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem}
+  nav a{display:block;padding:.7rem .4rem;border-bottom:1px solid #f0f4f8}
+  .search-box input{width:7rem}
+  main{padding:0 .9rem}
+  section.block{padding:2.3rem 0}
+  .about-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .activity-grid{grid-template-columns:1fr}
+  .activity{grid-template-columns:100px 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-inner{grid-template-columns:1fr}
+  .contact{padding:2rem 1.2rem}
+}
+@media (max-width:480px){
+  .search-box{display:none}
+  .hero-figure figcaption{font-size:.8rem;padding:.7rem .9rem}
+  .card-body{padding:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="老攻 首页"><span class="dot" aria-hidden="true"></span>老攻</a>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#works">老攻单品</a></li>
+        <li><a href="#timeline">发展历程</a></li>
+        <li><a href="#events">社区活动</a></li>
+        <li><a href="#voices">用户点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索老攻内容" aria-label="搜索老攻内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainnav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <span class="eyebrow">生活美学 · 城市慢生活</span>
+      <h1 id="hero-title">让认真生活的<em>老攻</em>，把日常过成值得收藏的作品</h1>
+      <p class="lead">老攻是一个从独立工作室成长起来的生活美学品牌。我们围绕器物、空间与人的关系做设计、做内容、也做社区，把那些容易被忽略的细节重新打磨出温度。老攻相信，美好的生活不需要昂贵，只需要有人愿意认真对待。</p>
+      <div class="hero-cta">
+        <a href="#works" class="btn btn-primary">浏览老攻单品</a>
+        <a href="#about" class="btn btn-ghost">了解老攻故事</a>
+      </div>
+      <div class="stats">
+        <div><strong>8 年</strong><span>持续打磨设计单品</span></div>
+        <div><strong>126 款</strong><span>老攻家居器物在售</span></div>
+        <div><strong>42 城</strong><span>社区线下活动覆盖</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=70" alt="老攻生活美学空间中的木质家具与暖光台灯" width="1200" height="900" loading="eager">
+      <figcaption>老攻 · 城市生活美学空间，一处可以放慢脚步的日常角落</figcaption>
+    </figure>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="sec-head">
+      <h2 id="about-title">老攻是谁：一支专注日常的创作团队</h2>
+      <p class="sec-desc">从一间不足三十平的工作室出发，老攻把设计、内容与社区三件事做成了彼此支撑的完整生态。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>老攻的名字来自团队最初的一句玩笑：把每件小事都当成正事来做的人，就是生活里的“老攻”。2018 年，几位设计师、编辑与手作人聚在一起，决定做一件不那么快的事——用一年时间打磨第一只白蜡木托盘。</p>
+        <p>如今的老攻，已经形成三条清晰的业务线。<strong>老攻设计单品</strong>专注家居陶器、木器与织物；<strong>老攻内容栏目</strong>以长图文和影像记录普通人的居住日常；<strong>老攻社区</strong>则在四十多座城市组织手作工作坊与旧物改造活动。</p>
+        <p>我们坚持小批量、可修复、可循环的产品原则。每一件老攻出品都会附上一张手写编号卡，记录材质、工艺与制作人。老攻认为，器物和人的关系应当是长期的，而不是一次性的消费关系。</p>
+        <p>设计上，老攻偏爱低饱和的自然色系与克制的线条，避免过度装饰。我们希望器物在家庭里安静地存在，用得越久，越能留下属于自己的痕迹。</p>
+        <blockquote>“老攻不追求让人一眼惊艳，只希望三年之后，你还在用它。”</blockquote>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=70" alt="老攻工作室内的陶器制作台与手作器皿" width="1000" height="1000" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="works" aria-labelledby="works-title">
+    <div class="sec-head">
+      <h2 id="works-title">老攻单品：可被长期使用的日常器物</h2>
+      <p class="sec-desc">按系列查看老攻的代表作品。点击标签筛选，也可以使用顶部搜索框查找具体单品或栏目。</p>
+    </div>
+    <div class="filters" id="filterRow" role="group" aria-label="老攻单品分类筛选">
+      <button class="chip active" data-cat="all">全部</button>
+      <button class="chip" data-cat="ceramic">陶器</button>
+      <button class="chip" data-cat="wood">木器</button>
+      <button class="chip" data-cat="fabric">织物</button>
+      <button class="chip" data-cat="light">照明</button>
+    </div>
+    <div class="grid-cards" id="cardGrid">
+      <article class="card" data-cat="ceramic" data-key="素白手捏陶杯 陶器 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="老攻素白手捏陶杯，杯口保留手作痕迹" width="800" height="500" loading="lazy">
+          <span class="badge">陶器系列</span>
+        </div>
+        <div class="card-body">
+          <h3>素白手捏陶杯</h3>
+          <p>以高岭土手捏成型，保留指腹的起伏。杯壁厚度经过反复测试，适合热茶与手冲咖啡，出窑后每只都略有不同。</p>
+          <div class="card-foot">
+            <span class="meta">容量 260ml · 手作编号</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="wood" data-key="白蜡木托盘 木器 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="老攻白蜡木托盘，木纹清晰，边缘圆润打磨" width="800" height="500" loading="lazy">
+          <span class="badge">木器系列</span>
+        </div>
+        <div class="card-body">
+          <h3>白蜡木长托盘</h3>
+          <p>老攻的第一件单品。整料切削，边缘手工倒角，表面使用植物木蜡油，可直接接触食物，也可作为玄关收纳。</p>
+          <div class="card-foot">
+            <span class="meta">长 38cm · 可修复打磨</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="fabric" data-key="亚麻桌旗 织物 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" alt="老攻亚麻桌旗铺在木质餐桌上，织物纹理自然" width="800" height="500" loading="lazy">
+          <span class="badge">织物系列</span>
+        </div>
+        <div class="card-body">
+          <h3>本色亚麻桌旗</h3>
+          <p>选用未漂染的亚麻原纱，经过水洗做旧处理，手感柔软。边缘为手工锁边，可机洗，越洗越有自然的褶皱质感。</p>
+          <div class="card-foot">
+            <span class="meta">180×40cm · 水洗做旧</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="light" data-key="纸灯罩台灯 照明 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="老攻纸灯罩台灯点亮后的暖黄光线" width="800" height="500" loading="lazy">
+          <span class="badge">照明系列</span>
+        </div>
+        <div class="card-body">
+          <h3>宣纸圆罩台灯</h3>
+          <p>以竹骨与手工宣纸做成灯罩，光线透过纸纤维变得柔和。适合床头与阅读角，老攻提供灯罩单独更换服务。</p>
+          <div class="card-foot">
+            <span class="meta">暖白光源 · 可换罩</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">153</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="wood" data-key="胡桃木砧板 木器 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="老攻胡桃木砧板，深浅木纹交错" width="800" height="500" loading="lazy">
+          <span class="badge">木器系列</span>
+        </div>
+        <div class="card-body">
+          <h3>胡桃木拼板砧板</h3>
+          <p>多块胡桃木条拼接，减少开裂风险。正面用于切菜，背面开有导水槽，官方提供年度养护提醒与油蜡补给。</p>
+          <div class="card-foot">
+            <span class="meta">40×28cm · 食品级木蜡</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">88</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ceramic" data-key="粗陶花器 陶器 老攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=70" alt="老攻粗陶花器插着干燥枝叶，陶面哑光" width="800" height="500" loading="lazy">
+          <span class="badge">陶器系列</span>
+        </div>
+        <div class="card-body">
+          <h3>粗陶哑光花器</h3>
+          <p>胎土中混入细砂，烧成后表面呈现细腻颗粒感。口沿略向外撇，适合插木本枝条或单一花材，是空间里的安静焦点。</p>
+          <div class="card-foot">
+            <span class="meta">高 22cm · 1240℃ 烧制</span>
+            <span>
+              <button class="like-btn" data-like="0" type="button" aria-pressed="false">♥ <span class="num">111</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有找到匹配的老攻内容，试试“陶器”“木器”“灯”等关键词。</div>
+  </section>
+
+  <section class="block" id="timeline" aria-labelledby="timeline-title">
+    <div class="sec-head">
+      <h2 id="timeline-title">老攻的八年：把慢功夫做成长期主义</h2>
+      <p class="sec-desc">从一只托盘到一座城市空间，老攻的每一步都来自真实的使用反馈。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2018-05">2018 年 5 月</time>
+        <h3>老攻工作室成立</h3>
+        <p>三位创始人在老城区租下一间旧仓库，第一件作品白蜡木长托盘完成打样。老攻这个名字被写在门上，用的是粉笔。</p>
+      </li>
+      <li>
+        <time datetime="2020-03">2020 年 3 月</time>
+        <h3>老攻内容栏目上线</h3>
+        <p>推出「一百种居住方式」系列，走访普通人的家，记录他们如何在有限空间里安排生活。老攻的第一篇长图文被广泛转发。</p>
+      </li>
+      <li>
+        <time datetime="2022-09">2022 年 9 月</time>
+        <h3>老攻社区启动</h3>
+        <p>第一场旧物改造工作坊在杭州举办，二十位参与者带来各自的旧衬衫与旧木凳。此后老攻社区扩展到四十余座城市。</p>
+      </li>
+      <li>
+        <time datetime="2024-11">2024 年 11 月</time>
+        <h3>可修复计划发布</h3>
+        <p>老攻宣布所有木器与照明产品提供修复与换件服务，并公开了材料清单。老攻认为，耐用品不该被轻易丢弃。</p>
+      </li>
+      <li>
+        <time datetime="2026-06">2026 年 6 月</time>
+        <h3>老攻生活美学空间开放</h3>
+        <p>首个集展厅、陶艺工坊与茶歇区于一体的老攻空间在南京开放，所有单品的制作过程都可以在这里被看到。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block" id="events" aria-labelledby="events-title">
+    <div class="sec-head">
+      <h2 id="events-title">老攻社区活动：在动手之间认识彼此</h2>
+      <p class="sec-desc">老攻社区不追求大规模，每场控制在二三十人，让每个人都有机会完成一件属于自己的器物。</p>
+    </div>
+    <div class="activity-grid">
+      <article class="activity">
+        <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=520&q=70" alt="老攻陶艺工作坊现场，参与者正在拉坯" width="520" height="400" loading="lazy">
+        <div class="activity-body">
+          <h3>周末拉坯体验课</h3>
+          <p>从揉泥、定中心到拉出第一只杯型，老攻的陶艺老师会全程一对一指导。烧制完成后，作品会寄到你手中。</p>
+          <div class="tag-row"><span class="tag">陶器</span><span class="tag">两小时</span><span class="tag">含材料</span></div>
+        </div>
+      </article>
+      <article class="activity">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=520&q=70" alt="老攻旧衣改造活动，大家围坐裁剪布料" width="520" height="400" loading="lazy">
+        <div class="activity-body">
+          <h3>旧衣改造计划</h3>
+          <p>带一件不再穿的旧衣来，老攻的缝纫志愿者帮你把它变成收纳袋、杯垫或书衣。现场提供针线与锁边设备。</p>
+          <div class="tag-row"><span class="tag">织物</span><span class="tag">零废弃</span><span class="tag">免费</span></div>
+        </div>
+      </article>
+      <article class="activity">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=520&q=70" alt="老攻木作课堂，学员在工作台上打磨木料" width="520" height="400" loading="lazy">
+        <div class="activity-body">
+          <h3>木作小课：做一只托盘</h3>
+          <p>了解白蜡木与胡桃木的差异，学习磨边与上蜡。老攻会讲解日常养护方式，让器物可以陪你很多年。</p>
+          <div class="tag-row"><span class="tag">木器</span><span class="tag">小班制</span><span class="tag">可带走</span></div>
+        </div>
+      </article>
+      <article class="activity">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=520&q=70" alt="老攻居住分享会，讲者与观众在客厅空间中交流" width="520" height="400" loading="lazy">
+        <div class="activity-body">
+          <h3>老攻居住分享会</h3>
+          <p>每月一场，邀请普通人来讲自己的家。不讲装修预算，只讲为什么这样摆、为什么留下那件旧东西。</p>
+          <div class="tag-row"><span class="tag">内容栏目</span><span class="tag">每月一期</span><span class="tag">线上同步</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="voices" aria-labelledby="voices-title">
+    <div class="sec-head">
+      <h2 id="voices-title">使用者眼中的老攻：来自真实日常的反馈</h2>
+      <p class="sec-desc">老攻的很多改进都来自使用者的留言，这些反馈被整理成具体的产品细节。</p>
+    </div>
+    <div class="voices">
+      <article class="voice">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>买老攻的陶杯是两年前的事了，现在杯口有一小段茶渍洗不掉，反而觉得它更像我的杯子。老攻说可以帮我去渍，我没舍得。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="老攻使用者林女士的头像" width="120" height="120" loading="lazy">
+          <span><b>林小满</b><small>杭州 · 使用老攻陶杯 2 年</small></span>
+        </div>
+      </article>
+      <article class="voice">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>参加了老攻的木作小课，做出来的托盘边缘不太齐，但每次端早餐都会想起那天下午的磨砂声。老攻的课不发证书，发的是好心情。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="老攻使用者周先生在工作坊的头像" width="120" height="120" loading="lazy">
+          <span><b>周野</b><small>成都 · 老攻社区成员</small></span>
+        </div>
+      </article>
+      <article class="voice">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>最喜欢老攻内容栏目里那句“家不是展示出来的”。看完那篇之后，我把客厅的装饰画收起来，挂上了自己拍的旧照片。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="老攻内容栏目读者的头像" width="120" height="120" loading="lazy">
+          <span><b>陈一川</b><small>南京 · 老攻读者</small></span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="sec-head">
+      <h2 id="faq-title">关于老攻的常见问答</h2>
+      <p class="sec-desc">如果你还想知道更多，欢迎通过下方联系方式告诉我们。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老攻的单品为什么每件都有细小的不同？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">老攻的陶器与木器大量保留手工环节，陶土的含水率、木料本身的纹理走向都会影响最终成品。这些细微差别不是瑕疵，而是老攻故意留下的手作痕迹，也是每件器物的唯一编号存在的原因。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老攻的木器开裂了怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">所有老攻木器都纳入可修复计划，你可以把器物寄回或带到老攻空间，我们会评估后做打磨与补蜡。日常建议避免长时间暴晒或浸泡，每季度上一次木蜡油可以明显延长使用寿命。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老攻社区活动如何报名，是否需要经验？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">老攻社区的活动均面向零基础开放，报名通过官方小程序或邮件进行。多数工作坊提供全部材料与工具，你只需要带着愿意动手的心情过来。名额有限，报名后会收到确认通知。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老攻是否接受定制或联名合作？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">接受。老攻每年会留出少量产能用于定制与联名，包括空间器物配套、节日礼盒与品牌内容共创。请在合作需求中说明时间节点与使用场景，我们会在一周内回复可行性。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="contact-title">
+    <div class="contact">
+      <div>
+        <h2 id="contact-title">订阅老攻来信</h2>
+        <p>每月一封，内容是新单品进展、社区活动排期与一篇居住观察。不发送营销广告，随时可以退订。</p>
+        <form class="subscribe" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+          <button type="submit">订阅老攻来信</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div><strong>品牌名称：</strong>老攻</div>
+        <div><strong>空间地址：</strong>南京市秦淮区老攻生活美学空间</div>
+        <div><strong>合作邮箱：</strong>hello@laogong.example</div>
+        <div><strong>工作时间：</strong>周一至周六 10:00–18:00</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="logo"><span class="dot" aria-hidden="true"></span>老攻</div>
+      <p>老攻是专注生活美学的设计品牌与内容社区，从一只白蜡木托盘开始，坚持小批量、可修复、可循环的器物理念，与你一起把日常过得更好。</p>
+    </div>
+    <div>
+      <h4>老攻单品</h4>
+      <ul>
+        <li><a href="#works">陶器系列</a></li>
+        <li><a href="#works">木器系列</a></li>
+        <li><a href="#works">织物系列</a></li>
+        <li><a href="#works">照明系列</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于老攻</h4>
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#timeline">发展历程</a></li>
+        <li><a href="#events">社区活动</a></li>
+        <li><a href="#voices">使用者点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>支持与服务</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+        <li><a href="#contact">订阅来信</a></li>
+        <li><a href="mailto:hello@laogong.example">合作洽谈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 老攻 · 生活美学品牌 保留所有权利</span>
+    <span>老攻提醒：器物有温度，使用时请留意安全</span>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 阅读进度条 */
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100;
+    bar.style.width=Math.min(100,Math.max(0,p))+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?(n+1):(n-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      toast(liked?'已为这件老攻单品点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      toast(saved?'已加入老攻收藏夹':'已从收藏夹移除');
+    });
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var chips=document.querySelectorAll('#filterRow .chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var matchCat=(activeCat==='all'||card.dataset.cat===activeCat);
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var ok=matchCat&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=(searchInput.value||'').trim();
+    toast(kw?'已筛选包含“'+kw+'”的老攻内容':'已显示全部老攻内容');
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 订阅反馈 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请填写正确的邮箱地址');
+      return;
+    }
+    toast('订阅成功，老攻来信将发送至 '+email);
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
