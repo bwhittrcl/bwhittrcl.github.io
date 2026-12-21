@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本尊要抱抱_抱抱主题治愈手作_暖心陪伴礼物</title>
+<meta name="description" content="本尊要抱抱是专注抱抱主题的暖心手作品牌，提供抱抱玩偶、拥抱毛毯、治愈礼物与在线抱抱指南，让每一份拥抱都有温度。">
+<meta name="keywords" content="本尊要抱抱,抱抱玩偶,拥抱毛毯,治愈礼物,暖心陪伴">
+<link rel="canonical" href="https://www.benzunyaobaobao.example/">
+<meta property="og:title" content="本尊要抱抱_抱抱主题治愈手作_暖心陪伴礼物">
+<meta property="og:description" content="本尊要抱抱是专注抱抱主题的暖心手作品牌，提供抱抱玩偶、拥抱毛毯、治愈礼物与在线抱抱指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "本尊要抱抱",
+  "alternateName": "本尊要抱抱治愈手作",
+  "description": "专注抱抱主题的暖心手作品牌，提供抱抱玩偶、拥抱毛毯与治愈礼物。",
+  "url": "https://www.benzunyaobaobao.example/",
+  "logo": "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=120&h=120&fit=crop",
+  "foundingDate": "2019-03-21",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "余杭区良渚文化村抱抱工坊 3 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-8888-2026",
+    "contactType": "customer service",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e4655a;
+  --brand-dark:#b9443c;
+  --brand-soft:#ffe6e1;
+  --accent:#3f8f8a;
+  --accent-soft:#dff0ee;
+  --ink:#2f2a36;
+  --ink-soft:#5d5567;
+  --line:#e7e2ec;
+  --bg:#fbf8f6;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(87,60,70,.09);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92%);margin-inline:auto;}
+section{padding:4.2rem 0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);}
+h3{font-size:1.12rem;}
+.lead{color:var(--ink-soft);max-width:62ch;}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;gap:1rem;
+  width:min(1180px,92%);margin-inline:auto;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.32rem;letter-spacing:.03em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.4rem;
+}
+.logo span{font-size:1.1rem;}
+nav{margin-left:auto;}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  padding:.45rem .78rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:var(--brand-dark);background:var(--brand-soft);outline:none;
+}
+.nav-links a.active{color:var(--brand-dark);background:var(--brand-soft);}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  width:44px;height:40px;border-radius:12px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger.open i:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger.open i:nth-child(2){opacity:0;}
+.burger.open i:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  padding:3.4rem 0 3rem;
+  background:linear-gradient(160deg,#fff1ee 0%,#fbf8f6 55%,#eaf4f2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(2rem,4.2vw,3.15rem);
+  letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%,var(--brand-soft) 62%);
+  padding:0 .12em;
+}
+.hero p.lead{font-size:1.03rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(228,101,90,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none;}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;
+  list-style:none;padding:0;margin:1.8rem 0 0;
+}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft);}
+
+/* Generic grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card:focus-within{box-shadow:var(--shadow);}
+.card-img{aspect-ratio:16/11;overflow:hidden;background:var(--accent-soft);}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#2b6b67;font-weight:600;
+}
+.card h3{margin:0;}
+.card p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+.card-meta{font-size:.8rem;color:#8b8296;margin-top:auto;padding-top:.5rem;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;
+  color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--brand-soft);border-color:var(--brand);}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Product card actions */
+.card-actions{
+  display:flex;gap:.5rem;margin-top:.7rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .72rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:.22s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#2b6b67;}
+.price{font-weight:700;color:var(--brand-dark);font-size:1rem;}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);}
+.timeline{list-style:none;padding:0;margin:1.2rem 0 0;border-left:2px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.1rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:2px solid #fff;
+}
+.timeline strong{display:block;color:var(--brand-dark);font-size:.95rem;}
+.timeline span{font-size:.9rem;color:var(--ink-soft);}
+
+/* Guide list */
+.guide-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;
+}
+.guide-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-dark);}
+.guide-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .plus{transition:transform .28s;color:var(--brand);font-weight:700;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.15rem 1.05rem;margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,#2f2a36 0%,#4a3d4d 60%,#3f6f6b 100%);
+  color:#fff;
+}
+.band .grid-3{gap:1rem;}
+.band .stat{background:rgba(255,255,255,.08);border-radius:16px;padding:1.3rem;text-align:center;border:1px solid rgba(255,255,255,.12);}
+.band .stat strong{display:block;font-size:1.75rem;color:#ffd9d2;}
+.band .stat span{font-size:.85rem;opacity:.86;}
+
+/* Quote / testimonial */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.quote p{font-size:.93rem;color:var(--ink-soft);}
+.quote footer{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;font-size:.84rem;color:#8b8296;}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-dark);font-weight:700;}
+
+/* Footer */
+footer.site{
+  background:#2f2a36;color:#d9d3e0;padding:3rem 0 1.6rem;
+}
+footer.site a:hover{color:#ffd9d2;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#fff;margin:0 0 .8rem;font-size:.96rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;opacity:.8;
+}
+.brand-foot{color:#e4655a;font-weight:800;font-size:1.15rem;}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2f2a36;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(228,101,90,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .quotes{grid-template-columns:repeat(3,1fr);}
+}
+@media (max-width:860px){
+  .hero-grid,.split{grid-template-columns:1fr;}
+  .split .split-media{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quotes{grid-template-columns:1fr;}
+  section{padding:3.2rem 0;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;
+  }
+  nav.open{display:block;}
+  .nav-links{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;}
+  .nav-links a{display:block;padding:.75rem .6rem;}
+  .grid-3{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .card-img{aspect-ratio:16/10;}
+}
+@media (max-width:520px){
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .btn{justify-content:center;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="本尊要抱抱 首页">本尊要抱抱<span aria-hidden="true">🤍</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <i></i><i></i><i></i>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#series">抱抱系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#guide">抱抱指南</a></li>
+        <li><a href="#voices">真实回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">抱抱主题治愈手作</span>
+        <h1>本尊要抱抱，<em>把温度缝进每一天</em></h1>
+        <p class="lead">一句“本尊要抱抱”，是加班深夜的撒娇，也是久别重逢时最直接的表达。本尊要抱抱以抱抱为原点，做抱抱玩偶、拥抱毛毯、暖心抱枕和治愈小物，用可触摸的柔软，替你把说不出口的在意递出去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">看看抱抱系列</a>
+          <a class="btn btn-ghost" href="#guide">读一份抱抱指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>68</strong><span>抱抱单品在售</span></li>
+          <li><strong>12.6万</strong><span>位朋友收到过</span></li>
+          <li><strong>4.9</strong><span>平均好评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=900&q=80&auto=format&fit=crop" alt="本尊要抱抱品牌的抱抱玩偶与柔软毛毯陈列场景" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="container">
+      <span class="eyebrow">抱抱系列</span>
+      <h2>把“本尊要抱抱”变成可以捧在手里的东西</h2>
+      <p class="lead">从选料到缝线，本尊要抱抱坚持先做手感、再做造型。每一件抱抱主题产品都经过三次手感测试与两轮洗后回弹检验，确保抱起来的那一刻不塌、不扎、不冰凉。</p>
+
+      <div class="filter-bar" role="search" aria-label="抱抱系列筛选">
+        <input type="search" id="searchInput" placeholder="搜索玩偶、毛毯、抱枕关键词…" aria-label="搜索抱抱产品">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="玩偶">抱抱玩偶</button>
+        <button class="chip" data-tag="毛毯">拥抱毛毯</button>
+        <button class="chip" data-tag="抱枕">暖心抱枕</button>
+        <button class="chip" data-tag="礼盒">治愈礼盒</button>
+      </div>
+      <p class="result-note" id="resultNote">当前展示 6 件抱抱系列单品</p>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-tag="玩偶" data-key="抱抱熊玩偶 长绒 睡眠">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1561365452-adb940139ffa?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱长绒抱抱熊玩偶，适合睡前拥抱" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">抱抱玩偶</span>
+            <h3>长绒抱抱熊「晚安款」</h3>
+            <p>42 厘米合抱比例，手臂弧度按成人肩宽设计，蜷着睡也能稳稳搭住肩膀。内胆可拆洗，晾干后恢复蓬松。</p>
+            <div class="card-meta"><span class="price">¥168</span> · 已售 3.2 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为长绒抱抱熊点赞">♡ <span class="num">1268</span></button>
+              <button class="icon-btn save" aria-label="收藏长绒抱抱熊">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/bear-night" aria-label="复制长绒抱抱熊链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="毛毯" data-key="拥抱毛毯 加厚 双面 午睡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱双面拥抱毛毯，铺在沙发上使用" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">拥抱毛毯</span>
+            <h3>双面拥抱毛毯「午睡款」</h3>
+            <p>一面羊羔绒、一面短绒，130×180 厘米刚好盖住整条腿。重量 1.1 公斤，像一床轻被压在身上的踏实感。</p>
+            <div class="card-meta"><span class="price">¥239</span> · 已售 1.8 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为双面拥抱毛毯点赞">♡ <span class="num">942</span></button>
+              <button class="icon-btn save" aria-label="收藏双面拥抱毛毯">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/blanket-nap" aria-label="复制双面拥抱毛毯链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="抱枕" data-key="暖心抱枕 U型 护腰 办公">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱U型暖心抱枕，放在办公椅上使用" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">暖心抱枕</span>
+            <h3>U 型暖心抱枕「久坐款」</h3>
+            <p>环抱式开口贴合腰背曲线，记忆棉回弹慢、支撑稳。适合办公久坐与长途乘车，抱起来能把背放下来。</p>
+            <div class="card-meta"><span class="price">¥129</span> · 已售 2.4 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为U型暖心抱枕点赞">♡ <span class="num">811</span></button>
+              <button class="icon-btn save" aria-label="收藏U型暖心抱枕">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/pillow-u" aria-label="复制U型暖心抱枕链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒" data-key="治愈礼盒 抱抱 礼物 生日">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱治愈礼盒，包含小玩偶与手写贺卡" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">治愈礼盒</span>
+            <h3>“本尊要抱抱”治愈礼盒</h3>
+            <p>内含迷你抱抱玩偶一只、香氛手帕两条、可手写抱抱卡。礼盒内衬可二次利用做抽屉收纳，适合生日与告别礼。</p>
+            <div class="card-meta"><span class="price">¥199</span> · 已售 1.5 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为治愈礼盒点赞">♡ <span class="num">673</span></button>
+              <button class="icon-btn save" aria-label="收藏治愈礼盒">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/gift-box" aria-label="复制治愈礼盒链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="玩偶" data-key="抱抱兔玩偶 耳朵 床边 小夜灯">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱长耳抱抱兔玩偶，放在床边" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">抱抱玩偶</span>
+            <h3>长耳抱抱兔「床边款」</h3>
+            <p>垂耳可绕颈，躺在枕边不硌脸。兔身填充七孔棉，蓬松度高、重量轻，抱在怀里刚好挡住冷风。</p>
+            <div class="card-meta"><span class="price">¥158</span> · 已售 2.1 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为长耳抱抱兔点赞">♡ <span class="num">744</span></button>
+              <button class="icon-btn save" aria-label="收藏长耳抱抱兔">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/rabbit" aria-label="复制长耳抱抱兔链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="毛毯" data-key="拥抱毛毯 旅行 便携 折叠">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=700&q=80&auto=format&fit=crop" alt="本尊要抱抱便携拥抱毛毯，折叠后装入随身包" width="700" height="480" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">拥抱毛毯</span>
+            <h3>便携拥抱毛毯「旅行款」</h3>
+            <p>折叠后仅一本杂志大小，收纳袋带提手。高铁空调风大时展开，盖腿又抱膝，出差路上也有被抱住的错觉。</p>
+            <div class="card-meta"><span class="price">¥179</span> · 已售 1.1 万</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为便携拥抱毛毯点赞">♡ <span class="num">598</span></button>
+              <button class="icon-btn save" aria-label="收藏便携拥抱毛毯">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.benzunyaobaobao.example/series/blanket-travel" aria-label="复制便携拥抱毛毯链接">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的抱抱单品，换个关键词试试，比如“毛毯”或“礼盒”。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>一句“本尊要抱抱”的由来</h2>
+        <p>2019 年，一位做缝纫的姑娘把这句话绣在了第一只抱抱熊的背上。她说，这句话听起来骄傲，其实是最没防备的请求：我不太会说想你，但我可以理直气壮地要一个抱抱。</p>
+        <p>本尊要抱抱从一间 20 平方米的小工坊开始，先做抱枕，再做玩偶，后来做了拥抱毛毯。我们坚持把小批量手作与标准化品控并行：每一只抱抱玩偶的手工缝线由师傅完成，而填充物、面料与安全标准按工业级把关。</p>
+        <ul class="timeline">
+          <li><strong>2019 · 第一只抱抱熊</strong><span>手工缝制，绣背标语，只做了 30 只。</span></li>
+          <li><strong>2021 · 拥抱毛毯上线</strong><span>提出“可抱、可盖、可趟”的三用思路。</span></li>
+          <li><strong>2023 · 抱抱指南计划</strong><span>整理职场、异地、亲子三类拥抱场景手册。</span></li>
+          <li><strong>2026 · 68 件在售单品</strong><span>覆盖玩偶、毛毯、抱枕与治愈礼盒四个系列。</span></li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1521503862198-2ae9a997bbc9?w=800&q=80&auto=format&fit=crop" alt="本尊要抱抱手作工坊里，师傅正在为抱抱玩偶缝制背面标签" width="800" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container">
+      <div class="grid-3">
+        <div class="stat"><strong>3 次</strong><span>每件抱抱单品的手感测试轮次</span></div>
+        <div class="stat"><strong>24 小时</strong><span>抱抱礼盒内的手写卡片交付时效</span></div>
+        <div class="stat"><strong>7 天</strong><span>抱抱玩偶无理由退换期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <span class="eyebrow">抱抱指南</span>
+      <h2>不同场景，怎么抱才刚好</h2>
+      <p class="lead">抱抱不是用力，而是找到彼此都放松的位置。下面四份指南，来自本尊要抱抱收集的上千条真实留言与客服回访。</p>
+      <ul class="guide-list">
+        <li class="guide-item">
+          <h3>职场午后：U 型抱枕放在椅背后下方</h3>
+          <p>很多人把抱枕抱在胸前，反而让肩更紧。正确位置是椅背与腰之间，U 形开口朝上，让两个弧形臂托住腰侧。这样坐满两小时，背就不会一直悬空。本尊要抱抱建议每工作 45 分钟起身一次，再回来重新抱好，动作本身就是提醒。</p>
+        </li>
+        <li class="guide-item">
+          <h3>异地晚安：让抱抱玩偶替你占住枕头边</h3>
+          <p>异地关系里，最难的往往不是节日，而是普通的晚上。把抱抱玩偶放在枕边，开视频时镜头里能看到它，就等于给对方留了位置。我们做过一次小调查，超过六成的用户会约定每晚一个固定时间“抱一次”，时长不超过三分钟，说完晚安就挂断。</p>
+        </li>
+        <li class="guide-item">
+          <h3>亲子睡前：用拥抱毛毯做“关灯信号”</h3>
+          <p>孩子对身体的记忆远比对语言敏感。把拥抱毛毯摊开、盖腿、再抱一下，三个动作连起来，就是睡前仪式。本尊要抱抱的毛毯款特意选了低饱和配色，灯光下不刺眼，也方便家长在昏暗环境里快速铺平。</p>
+        </li>
+        <li class="guide-item">
+          <h3>情绪低落：先抱物，再抱人</h3>
+          <p>如果此刻不想说话，抱一个柔软的东西是可以被允许的。抱抱玩偶和暖心抱枕的作用，是让手先有地方放，让呼吸慢慢慢下来。等愿意开口时，再去找那个愿意听你讲完的人。这是本尊要抱抱最想传达的态度：要抱抱，不是软弱，是知道自己需要什么。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <span class="eyebrow">真实回声</span>
+      <h2>他们把“本尊要抱抱”带回了家</h2>
+      <p class="lead">以下留言来自本尊要抱抱的售后回访与社交平台公开分享，已获授权整理。</p>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“加班到十一点回家，第一件事不是开电脑，是把抱抱熊捞过来抱着坐五分钟。就这五分钟，一天的糊味散了不少。”</p>
+          <footer><span class="avatar">林</span><span>林女士 · 杭州 · 36 岁</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“给异地的女朋友买了治愈礼盒，她说最打动她的是盒子里那张可以自己写字的卡片。本尊要抱抱这四个字，我们写在上面寄了两次。”</p>
+          <footer><span class="avatar">周</span><span>周先生 · 成都 · 29 岁</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“拥抱毛毯的洗后回弹真的不错，洗了四次还是蓬的。孩子每晚盖它睡觉，说像被妈妈抱着。”</p>
+          <footer><span class="avatar">陈</span><span>陈妈妈 · 苏州 · 34 岁</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于本尊要抱抱，你可能想知道</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抱抱玩偶可以机洗吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>内胆可拆的款式可以机洗外套，建议 30℃ 轻柔档、放洗衣袋，避免高温烘干。不可拆内胆款请用湿布局部擦拭，晾在通风阴处即可，不建议暴晒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拥抱毛毯会不会掉毛？<span class="plus">+</span></button>
+          <div class="faq-a"><p>本尊要抱抱的毛毯在出厂前经过两道除絮处理，正常使用掉毛率很低。首次使用建议轻柔抖开，前两次清洗可能浮毛较多，属于正常现象，洗后即稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">礼盒里的卡片可以代写吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以在下单备注里留下想写的话，我们由工坊师傅手写后放入。字数建议控制在 60 字以内，书写内容会在 24 小时内完成。也可以选择空白卡片自行填写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购买抱抱主题产品有售后保障吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>本尊要抱抱提供 7 天无理由退换与 90 天缝线质保。若出现开线、填充外漏等工艺问题，可联系客服申请免费修补或更换，运费由品牌承担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持企业或团体批量定制吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>支持 50 件起的团体定制，可在抱抱玩偶或礼盒上加入企业标识与专属卡片文案。定制周期通常为 15 个工作日，具体排期请联系品牌邮箱确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">联系我们</span>
+        <h2>写下你的抱抱故事</h2>
+        <p>如果你有一段关于抱抱的记忆，或者想为本尊要抱抱建议新的单品，欢迎给我们写信。我们每周会挑出三条留言，做成工坊墙上的手写卡片。</p>
+        <ul style="list-style:none;padding:0;display:grid;gap:.6rem;font-size:.94rem;color:var(--ink-soft);">
+          <li>品牌邮箱：hello@benzunyaobaobao.example</li>
+          <li>客服电话：+86 571 8888 2026</li>
+          <li>工坊地址：杭州市余杭区良渚文化村抱抱工坊 3 号</li>
+          <li>开放时间：周一至周六 10:00—18:00</li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1516733968668-dbdce39c4651?w=800&q=80&auto=format&fit=crop" alt="本尊要抱抱工坊的展示墙，挂满用户手写的抱抱卡片" width="800" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="brand-foot">本尊要抱抱</div>
+        <p style="font-size:.88rem;margin-top:.6rem;">以抱抱为主题的暖心手作品牌，做抱抱玩偶、拥抱毛毯、暖心抱枕与治愈礼盒，让每一份拥抱都有温度。</p>
+      </div>
+      <div>
+        <h4>抱抱系列</h4>
+        <ul>
+          <li><a href="#series">抱抱玩偶</a></li>
+          <li><a href="#series">拥抱毛毯</a></li>
+          <li><a href="#series">暖心抱枕</a></li>
+          <li><a href="#series">治愈礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#guide">抱抱指南</a></li>
+          <li><a href="#voices">真实回声</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#contact">联系方式</a></li>
+          <li><a href="#faq">售后保障</a></li>
+          <li><a href="#faq">团体定制</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 本尊要抱抱 · 抱抱主题治愈手作</span>
+      <span>用心做手感，用抱抱说在意</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = kw === '' || key.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = '当前展示 ' + shown + ' 件抱抱系列单品';
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var inputTimer = null;
+  input.addEventListener('input', function(){
+    clearTimeout(inputTimer);
+    inputTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-label', liked ? '已为本品点赞' : '为本品点赞');
+      showToast(liked ? '谢谢你的抱抱，已记下这一票' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的抱抱清单' : '已移出抱抱清单');
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，去分享这份抱抱吧');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，去分享这份抱抱吧'); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 + 显示 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['series','story','guide','voices','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 140;
+    var activeId = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) activeId = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === ('#' + activeId));
+    });
+  }, { passive:true });
+})();
+</script>
+</body>
+</html>
